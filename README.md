@@ -9,7 +9,7 @@
 
 ## 📊 Overview
 
-This example demonstrates how to customize cell values in a Blazor Pivot Table during Excel export operations. Apply custom formatting, data transformations, and conditional logic to enrich exported data with dynamic calculations and styled output.
+This example demonstrates how to customize cell values in a [Blazor Pivot Table](https://www.syncfusion.com/blazor-components/blazor-pivot-table) during Excel export operations. Apply custom formatting, data transformations, and conditional logic to enrich exported data with dynamic calculations and styled output.
 
 ## ✨ Key Features
 
@@ -27,21 +27,39 @@ This example demonstrates how to customize cell values in a Blazor Pivot Table d
 - **UI Components**: Syncfusion.Blazor.PivotTable v35.2.12
 - **Excel Engine**: Syncfusion.Blazor components
 
-## 📦 Installation & Quick Start
+## Prerequisites
 
-### Prerequisites
-- Visual Studio 2026 or VS Code
-- .NET 10.0 SDK or later
-- Syncfusion license (community edition available)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-### Setup Steps
-1. Clone this repository
-2. Open `CustomizingCellValue.sln` in Visual Studio 2026
-3. Restore NuGet packages: `Right-click Solution → Restore NuGet Packages`
-4. Build the solution: `Ctrl+Shift+B`
-5. Run the project: `F5`
+## How to run the project
 
-The application launches at `http://localhost:5001`
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`CustomizingCellValue.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CustomizingCellValue.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## 🚀 Usage
 
@@ -51,7 +69,7 @@ The application launches at `http://localhost:5001`
 4. Click **Export to Excel** to download
 5. Open the Excel file to see custom-formatted cell values
 
-## 🧩 Project Structure
+## 🧩 Project structure
 
 ```
 ├── Components/
@@ -83,8 +101,7 @@ Modify `appsettings.json` and `appsettings.Development.json` to customize:
 
 ## 📚 Resources
 
-- [Syncfusion Blazor Pivot Table Docs](https://blazor.syncfusion.com/documentation/pivot-table/getting-started)
-- [ASP.NET Core Blazor Guide](https://learn.microsoft.com/en-us/aspnet/core/blazor/)
+- [Syncfusion Blazor Pivot Table Docs](https://help.syncfusion.com/grid-sdk/blazor/pivot-table/getting-started)
 - [Project Repository](https://github.com/SyncfusionExamples/)
 
 ## 📄 License
