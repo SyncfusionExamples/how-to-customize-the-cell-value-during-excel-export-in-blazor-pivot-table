@@ -1,7 +1,7 @@
 # 🔄 Blazor Pivot Table: Custom Excel Cell Value Export
 
 [![License](https://img.shields.io/badge/license-SEE%20LICENSE-blue.svg)](https://www.syncfusion.com/content/downloads/syncfusion_license.pdf)
-[![.NET](https://img.shields.io/badge/.NET-7.0-512BD4.svg)](https://dotnet.microsoft.com/)
+[![.NET](https://img.shields.io/badge/.NET-10.0-512BD4.svg)](https://dotnet.microsoft.com/)
 [![Visual Studio](https://img.shields.io/badge/Visual%20Studio-2022-5C2D91.svg)](https://visualstudio.microsoft.com/)
 [![Syncfusion](https://img.shields.io/badge/Syncfusion-Blazor%20PivotTable-FF6B35.svg)](https://www.syncfusion.com/)
 
@@ -22,21 +22,21 @@ This example demonstrates how to customize cell values in a Blazor Pivot Table d
 ## 🛠 Technology Stack
 
 - **Framework**: ASP.NET Core Blazor (Server-Side)
-- **Language**: C# 11+
-- **.NET Version**: 7.0+
-- **UI Components**: Syncfusion.Blazor.PivotTable v23.1.44
+- **Language**: C# 14
+- **.NET Version**: 10.0+
+- **UI Components**: Syncfusion.Blazor.PivotTable v35.2.12
 - **Excel Engine**: Syncfusion.Blazor components
 
 ## 📦 Installation & Quick Start
 
 ### Prerequisites
-- Visual Studio 2022 or VS Code
-- .NET 7.0 SDK or later
+- Visual Studio 2026 or VS Code
+- .NET 10.0 SDK or later
 - Syncfusion license (community edition available)
 
 ### Setup Steps
 1. Clone this repository
-2. Open `CustomizingCellValue.sln` in Visual Studio 2022
+2. Open `CustomizingCellValue.sln` in Visual Studio 2026
 3. Restore NuGet packages: `Right-click Solution → Restore NuGet Packages`
 4. Build the solution: `Ctrl+Shift+B`
 5. Run the project: `F5`
@@ -54,12 +54,12 @@ The application launches at `http://localhost:5001`
 ## 🧩 Project Structure
 
 ```
-├── Pages/
-│   ├── Index.razor          # Main Pivot Table UI
-│   └── FetchData.razor      # Data source
-├── Data/
-│   ├── WeatherForecast.cs   # Data models
-│   └── WeatherForecastService.cs
+├── Components/
+│   ├── App.razor            # Root HTML document
+│   ├── Routes.razor         # Router
+│   ├── Layout/              # MainLayout, NavMenu
+│   └── Pages/
+│       └── Home.razor       # Main Pivot Table UI
 ├── appsettings.json         # Configuration
 └── Program.cs               # Startup setup
 ```
