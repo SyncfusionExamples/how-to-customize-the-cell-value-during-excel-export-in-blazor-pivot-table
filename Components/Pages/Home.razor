@@ -54,9 +54,16 @@
 
     public void ExcelQueryCellInfo(ExcelQueryCellInfoEventArgs<ProductDetails> args)
     {
-        if (args.Column.Index > 0 && Convert.ToInt32(args.Value) > 1000)
+        if (args.Column.Index > 0)
         {
-            args.Cell.Value = string.Format("$ {0}", args.Value);
+            if (Convert.ToInt32(args.Value) > 1000)
+            {
+                args.Cell.Value = "Completed";
+            }
+            else if (Convert.ToInt32(args.Value) < 1000)
+            {
+                args.Cell.Value = "Pending";
+            }
         }
     }
 
