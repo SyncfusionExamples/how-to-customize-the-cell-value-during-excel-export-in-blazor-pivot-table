@@ -1,4 +1,5 @@
 ﻿@page "/"
+@rendermode InteractiveServer
 
 @using Syncfusion.Blazor.PivotView
 @using Syncfusion.Blazor.Buttons
@@ -68,7 +69,7 @@
 
     public async Task OnClick(Microsoft.AspNetCore.Components.Web.MouseEventArgs args)
     {
-        await Pivot.ExportToExcelAsync();
+        await Pivot.ExportToExcelAsync(new ExcelExportProperties());
     }
 
     public class ProductDetails
